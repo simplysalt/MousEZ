@@ -1,2 +1,2 @@
-# MousEZ
-This repository is strictly for MousEZ bug reports. Contributions are currently not accepted.
+#### This repository is not open to direct contributions.
+Bug reports, feature requests, etc. can be submitted on the [Issues](../../issues) page.
